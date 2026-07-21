@@ -6,7 +6,7 @@ authors: "Sean Huang"
 collaborators: ""
 funding: ""
 license: ""
-homepage: ""
+homepage: "https://github.com/gift9224/sage-summer-app"
 source:
   architectures:
     - "linux/amd64"
